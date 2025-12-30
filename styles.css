@@ -161,7 +161,6 @@ button,input:where([type=button]),input:where([type=reset]),input:where([type=su
 }
 
 :-moz-ui-invalid {
-    box-shadow: none
 }
 
 progress {
@@ -269,10 +268,6 @@ img,video {
     --tw-ring-offset-width: 0px;
     --tw-ring-offset-color: #fff;
     --tw-ring-color: rgba(59,130,246,.5);
-    --tw-ring-offset-shadow: 0 0 #0000;
-    --tw-ring-shadow: 0 0 #0000;
-    --tw-shadow: 0 0 #0000;
-    --tw-shadow-colored: 0 0 #0000;
     --tw-blur: ;
     --tw-brightness: ;
     --tw-contrast: ;
@@ -281,7 +276,6 @@ img,video {
     --tw-invert: ;
     --tw-saturate: ;
     --tw-sepia: ;
-    --tw-drop-shadow: ;
     --tw-backdrop-blur: ;
     --tw-backdrop-brightness: ;
     --tw-backdrop-contrast: ;
@@ -323,10 +317,6 @@ img,video {
     --tw-ring-offset-width: 0px;
     --tw-ring-offset-color: #fff;
     --tw-ring-color: rgba(59,130,246,.5);
-    --tw-ring-offset-shadow: 0 0 #0000;
-    --tw-ring-shadow: 0 0 #0000;
-    --tw-shadow: 0 0 #0000;
-    --tw-shadow-colored: 0 0 #0000;
     --tw-blur: ;
     --tw-brightness: ;
     --tw-contrast: ;
@@ -335,7 +325,6 @@ img,video {
     --tw-invert: ;
     --tw-saturate: ;
     --tw-sepia: ;
-    --tw-drop-shadow: ;
     --tw-backdrop-blur: ;
     --tw-backdrop-brightness: ;
     --tw-backdrop-contrast: ;
