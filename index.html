@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind CSS Styles Demo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-lightblue">
+    
+    <!-- Header Section -->
+    <header class="fixed top-0 left-0 w-full bg-white z-50 p-4">
+        <nav class="flex items-center justify-between max-w-6xl mx-auto">
+            <a href="#" class="text-xl font-bold hover:text-black">Logo</a>
+            <ul class="flex gap-4">
+                <li><a href="#" class="hover:text-black">Home</a></li>
+                <li><a href="#" class="hover:text-black">About</a></li>
+                <li><a href="#" class="hover:text-black">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="pt-20 px-4">
+        
+        <!-- Hero Section -->
+        <section class="relative min-h-screen flex items-center justify-center">
+            <div class="text-center">
+                <h1 class="text-4xl md:text-6xl font-bold mb-4">Tailwind CSS v3.4.3</h1>
+                <p class="text-lg text-coldgreytext mb-8">A utility-first CSS framework demonstration</p>
+                <button class="bg-black text-white px-6 py-3 rounded-lg hover:bg-medgrey hover:text-black transition-all">
+                    Get Started
+                </button>
+            </div>
+        </section>
+
+        <!-- Features Grid -->
+        <section class="py-16">
+            <h2 class="text-3xl font-bold text-center mb-12">Features</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-6 max-w-6xl mx-auto">
+                
+                <!-- Card 1 -->
+                <div class="group relative bg-white rounded-xl p-6 shadow-lg hover:bg-lightblue transition-all">
+                    <div class="group-hover:scale-105 transition-transform">
+                        <h3 class="text-xl font-semibold mb-2 group-hover:text-black">Responsive</h3>
+                        <p class="text-coldgreytext">Built-in responsive breakpoints for all screen sizes.</p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="group relative bg-white rounded-xl p-6 shadow-lg hover:bg-lightblue transition-all">
+                    <div class="group-hover:scale-105 transition-transform">
+                        <h3 class="text-xl font-semibold mb-2 group-hover:text-black">Customizable</h3>
+                        <p class="text-coldgreytext">CSS variables for easy theme customization.</p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="group relative bg-white rounded-xl p-6 shadow-lg hover:bg-lightblue transition-all">
+                    <div class="group-hover:scale-105 transition-transform">
+                        <h3 class="text-xl font-semibold mb-2 group-hover:text-black">Modern</h3>
+                        <p class="text-coldgreytext">Uses modern CSS features and best practices.</p>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="group relative bg-white rounded-xl p-6 shadow-lg hover:bg-lightblue transition-all">
+                    <div class="group-hover:scale-105 transition-transform">
+                        <h3 class="text-xl font-semibold mb-2 group-hover:text-black">Lightweight</h3>
+                        <p class="text-coldgreytext">Optimized CSS output for production.</p>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="group relative bg-white rounded-xl p-6 shadow-lg hover:bg-lightblue transition-all">
+                    <div class="group-hover:scale-105 transition-transform">
+                        <h3 class="text-xl font-semibold mb-2 group-hover:text-black">Accessible</h3>
+                        <p class="text-coldgreytext">Built with accessibility in mind.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Block Content Demo -->
+        <section class="py-16 max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-12">Content Block</h2>
+            <div class="block_content bg-white rounded-xl p-8 shadow-lg">
+                <p>This is a demonstration of the block content styles. The CSS includes special paragraph spacing rules that add margin between paragraphs automatically.</p>
+                <p>Notice how this paragraph has proper spacing from the previous one. The <a href="#">links within the content</a> also have hover effects applied using CSS custom properties.</p>
+                <p>The styles use CSS variables like <code>--coldgrey</code> and <code>--medgrey</code> for consistent theming throughout the application.</p>
+            </div>
+        </section>
+
+        <!-- Button Styles -->
+        <section class="py-16">
+            <h2 class="text-3xl font-bold text-center mb-12">Button Styles</h2>
+            <div class="flex flex-wrap justify-center gap-4">
+                <button class="px-6 py-3 bg-black text-white rounded-lg hover:bg-medgrey hover:text-black transition-all">
+                    Primary Button
+                </button>
+                <button class="px-6 py-3 border-2 border-black rounded-lg hover:border-medgrey hover:bg-lightblue transition-all">
+                    Secondary Button
+                </button>
+                <button class="px-6 py-3 bg-medgrey rounded-lg hover:bg-lightblue transition-all" disabled>
+                    Disabled Button
+                </button>
+            </div>
+        </section>
+
+        <!-- Form Elements -->
+        <section class="py-16 max-w-md mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-12">Form Elements</h2>
+            <form class="bg-white rounded-xl p-8 shadow-lg">
+                <div class="mb-4">
+                    <label class="block mb-2 font-semibold">Name</label>
+                    <input type="text" placeholder="Enter your name" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                </div>
+                <div class="mb-4">
+                    <label class="block mb-2 font-semibold">Email</label>
+                    <input type="email" placeholder="Enter your email" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                </div>
+                <div class="mb-4">
+                    <label class="block mb-2 font-semibold">Message</label>
+                    <textarea placeholder="Enter your message" rows="4" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+                </div>
+                <button type="submit" class="w-full px-6 py-3 bg-black text-white rounded-lg hover:bg-medgrey hover:text-black transition-all">
+                    Submit
+                </button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white py-8 mt-16">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <p class="text-coldgreytext">&copy; 2024 Tailwind CSS Demo. Built with Tailwind CSS v3.4.3</p>
+        </div>
+    </footer>
+
+</body>
+</html>
